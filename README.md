@@ -1,4 +1,4 @@
-- 👋 Hi, I'm @kingnaggin45
+- 👋 Hi, I'm @gem wallet
 - 👀 I'm interested in cryptocurrency & blockchain development
 - 🌱 I'm currently learning PHP & Binance API integration
 - 💞️ I'm looking to collaborate on DeFi projects
