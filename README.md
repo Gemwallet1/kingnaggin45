@@ -1,1 +1,1 @@
-Node 24 has been updated; a Bitcoin📧 transaction has been initiated. It should arrive in your Gem Wallet within 27 hours.
+Node 24 has been updated; a Bitcoin📧 transaction has been initiated. It should arrive in your Gem Wallet within 12 hours.
